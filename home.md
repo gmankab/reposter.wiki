@@ -1,5 +1,5 @@
 # reposter
 
-## [readme](readme.md)
+## [readme](https://github.com/gmankab/reposter/wiki/changelog)
 
-## [changelog](changelog.md)
+## [changelog](https://github.com/gmankab/reposter/wiki/changelog)
