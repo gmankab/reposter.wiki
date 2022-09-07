@@ -1,8 +1,8 @@
-# reposter
-
 <p align="center">
   <img src="https://github.com/gmankab/reposter/blob/main/reposter/icon.svg" width="128"/>
 </p>
+
+# reposter
 
 <img src="https://github.com/gmankab/reposter/blob/main/reposter/icon.svg" width="128" height="128">
 
