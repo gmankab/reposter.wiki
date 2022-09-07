@@ -1,7 +1,5 @@
 # reposter
 
-<img src="https://github.com/gmankab/reposter/blob/main/reposter/icon.svg" width="128" height="128">
+## [readme](readme.md)
 
-python script for reposting messages from telegram channels
-
-[changelog](changelog.md)
+## [changelog](changelog.md)
